@@ -1,0 +1,5 @@
+SuperAdmin Abisheka performed action: Registered new admin with ID 73725207-eed3-4b78-b6f2-c4afa8fb0dc7 with full access.
+SuperAdmin Ranindu performed action: Registered new admin with ID 9d8e1aaf-8e11-4f47-8afb-4d1eb3b3b0f6 with full access.
+SuperAdmin Ranindu performed action: Deleted admin with ID 9d8e1aaf-8e11-4f47-8afb-4d1eb3b3b0f6 with full access.
+RegularAdmin Ranindu performed action: Registered new admin with ID 9db8d0fb-acc4-4ac2-8772-aa7d0e1a8385 with limited access.
+RegularAdmin Ranindu performed action: Deleted admin with ID 9db8d0fb-acc4-4ac2-8772-aa7d0e1a8385 with limited access.
